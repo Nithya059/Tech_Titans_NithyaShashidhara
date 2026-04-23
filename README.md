@@ -102,10 +102,10 @@ Unlike traditional platforms, our system combines **Machine Learning**, **techni
 
 ---
 
-## 👥 Team Details (Optional)
+## 👥 Team Details 
 
-- Team Name: [Your Team Name]  
-- Members: [Add names if required]  
+- Team Name: Tech Titans
+  
 
 ---
 
