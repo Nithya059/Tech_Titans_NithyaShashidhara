@@ -1,4 +1,4 @@
-# 📊 AI Investor: Intelligent Stock Signal & Decision Support System
+# 📊 
 
 ---
 
